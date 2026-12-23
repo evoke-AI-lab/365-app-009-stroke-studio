@@ -1,0 +1,469 @@
+.stFrame {
+  background: #201f21;
+  isolation: isolate;
+}
+#stStage {
+  transition: transform 0.42s ease;
+}
+#stStage.stFar {
+  transform: scale(0.41);
+}
+.stOverlay {
+  position: absolute;
+  bottom: 15px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+}
+.stOverlay .rBtn {
+  background: #101418da;
+  border: 1px solid #ffffff50;
+  color: #fffdf8;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px #13111244;
+}
+.stShops,
+.stCutRow,
+.stWall {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.stShops button,
+.stCutRow button,
+.stWall button {
+  position: relative;
+  display: block;
+  text-align: left;
+  min-width: 0;
+  padding: 0;
+  border-radius: 14px;
+  background: #211816;
+  overflow: hidden;
+  color: white;
+  font-size: 14px;
+  border: 0;
+}
+.stShops canvas,
+.stWall canvas,
+.stCutRow canvas {
+  width: 100%;
+  display: block;
+}
+.stShops button canvas {
+  aspect-ratio: 2/1;
+  object-fit: cover;
+}
+.stShops button[aria-pressed='true'] {
+  outline: 3px solid var(--r-accent);
+  outline-offset: 3px;
+}
+.stShops button:not([aria-pressed='true']) canvas {
+  opacity: 0.76;
+}
+.stShops button span,
+.stCutRow span,
+.stWall span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 30px 10px 9px 13px;
+  display: block;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  background: linear-gradient(transparent, #1c0a04ed);
+}
+.stShops button[aria-pressed='true'] span:after {
+  content: '✓';
+  float: right;
+}
+.stShops button:hover canvas {
+  opacity: 1;
+}
+.stWords {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+}
+.stWords button {
+  position: relative;
+  flex: 1;
+  max-width: 108px;
+  border: 1px solid #d7c8b5;
+  border-radius: 10px;
+  padding: 3px;
+  min-height: 38px;
+  min-width: 0;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(0deg, transparent 49%, #bd8b5725 50%, transparent 51%),
+    linear-gradient(90deg, transparent 49%, #bd8b5725 50%, transparent 51%), #f9f2e5;
+}
+.stWords button i {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: grid;
+  background: #fff6e9;
+  border-radius: 8px 0;
+  padding: 3px;
+  color: #764634;
+}
+.stWords button:hover {
+  border-color: #b1431b;
+}
+#stTints {
+  gap: 7px;
+}
+#stTints button {
+  background: #251f22;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid #222;
+}
+#stTints button:before {
+  content: '';
+  display: block;
+  height: 6px;
+  width: 54%;
+  background: var(--ink5);
+  border-radius: 5px;
+  box-shadow:
+    0 0 6px var(--ink4),
+    0 0 17px 3px var(--ink4);
+}
+#stTints button[aria-pressed='true'] {
+  outline: 2px solid #ab411b;
+  outline-offset: 2px;
+}
+.stDials {
+  display: grid;
+  gap: 8px;
+}
+.stCutRow {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+.stCutRow span {
+  padding: 6px;
+}
+.stPad {
+  margin: 0 auto;
+  width: min(100%, 36dvh, 360px);
+  position: relative;
+}
+.stPad b {
+  position: absolute;
+  right: 6px;
+  top: 4px;
+  color: #977451;
+  font-size: 20px;
+  pointer-events: none;
+}
+#stHand {
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: crosshair;
+  border-radius: 12px;
+  border: 1px solid #d7c5ad;
+  background:
+    repeating-linear-gradient(#ab98742b 0 1px, transparent 1px 10%),
+    repeating-linear-gradient(90deg, #ab98742b 0 1px, transparent 1px 10%), #fff8e9;
+}
+.stAlpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-top: 10px;
+}
+.stAlpha .rBtn {
+  font-size: 18px;
+  padding: 6px;
+}
+.stFrame + .stShops {
+  margin-inline: 4px;
+}
+.stTrial::backdrop {
+  background: #191919 !important;
+}
+.stBlack {
+  border-radius: 13px;
+  background: #1c1e20;
+  display: grid;
+  place-items: center;
+  padding-block: 6vh;
+}
+.stBlack canvas {
+  width: 56%;
+  height: auto;
+  max-height: 48dvh;
+  object-fit: contain;
+}
+.stTest {
+  min-height: min(340px, 50vh);
+  width: min(100%, 440px);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+.stRead {
+  display: flex;
+  gap: 5px;
+}
+.stRead span {
+  min-width: 0;
+  background: #ebf7f2;
+  color: #185552;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+.stRead span.wrong {
+  background: #fff1d2;
+  color: #953412;
+}
+.stRead b,
+.stRead i {
+  display: block;
+  font-style: normal;
+  font-weight: 650;
+  font-size: clamp(16px, 4vw, 28px);
+}
+.stTurn {
+  display: grid;
+  grid-template-columns: 25% 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+}
+.stTurn canvas,
+.stPoster,
+.stAB canvas {
+  border-radius: 10px;
+}
+.stAB {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.stAB b {
+  display: block;
+  margin-top: 6px;
+}
+.stWall {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.stWall span {
+  white-space: normal;
+}
+.stPoster {
+  margin: auto;
+  max-height: 60dvh;
+  object-fit: contain;
+}
+@media (min-width: 1150px) and (max-height: 950px) {
+  #w4.r-type .rWrap {
+    max-width: calc(98vh + 344px);
+  }
+  .r-type .rSplit {
+    grid-template-columns: minmax(0, 1.86fr) minmax(354px, 1fr);
+  }
+}
+@media (max-width: 880px) and (orientation: portrait), (max-width: 670px) {
+  .stDials {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .stShops {
+    gap: 9px;
+  }
+  .stOverlay {
+    right: 9px;
+    bottom: 9px;
+    gap: 6px;
+  }
+  .stOverlay .rBtn {
+    min-height: 37px;
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  .stWords button {
+    max-width: 68px;
+  }
+  .stWords button i {
+    padding: 1px;
+  }
+  .stShops button span {
+    padding: 18px 6px 6px;
+    font-size: 12px;
+  }
+  .stShops button canvas {
+    aspect-ratio: 1.6;
+  }
+  .stShops button {
+    border-radius: 9px;
+  }
+  .r-type .rTopline h2 {
+    max-width: 19em;
+  }
+  .r-type .rTopline .rBtn {
+    flex: none;
+  }
+  .r-type .stWords button:nth-child(6) ~ button i {
+    display: none;
+  }
+  .stWall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stWall span {
+    font-size: 12px;
+    padding: 14px 6px 5px;
+  }
+  .stRead span {
+    padding: 5px;
+  }
+  .stAB {
+    grid-template-columns: 1fr;
+  }
+  .stAB canvas {
+    width: 100%;
+    max-height: 31vh;
+    object-fit: contain;
+  }
+  .stBlack canvas {
+    width: 76%;
+  }
+  .stTest .cChoice {
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 8px 6px;
+  }
+}
+@media (max-width: 460px) {
+  #w4.r-type h2 {
+    font-size: 19px;
+  }
+  .r-type .rTopline .rBtn svg {
+    display: none;
+  }
+  .r-type .rMeta {
+    display: none;
+  }
+  .stTurn {
+    grid-template-columns: 1fr auto;
+  }
+  .stTurn canvas {
+    display: none;
+  }
+  .stWords:has(button:nth-child(6)) i {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #stStage {
+    transition: none;
+  }
+}
+@media (max-width: 880px) and (orientation: portrait), (max-width: 670px) {
+  .r-type .rCard > .rGroup:last-child {
+    grid-row: 1;
+  }
+  .r-type .rCard > .rBetween:first-child {
+    grid-row: 2;
+  }
+  .r-type .rCard .rBig {
+    min-height: 43px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 460px) {
+  .r-type .rCard {
+    gap: 9px;
+  }
+  .r-type .rFrame {
+    border-radius: 14px;
+  }
+}
+
+.stTest.stReply {
+  gap: 11px;
+}
+.stReply #stAnswer {
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 0.06em;
+  padding-inline: 7px;
+}
+.stReply #stAnswer::placeholder {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+.stReply #stReadErr:empty {
+  display: none;
+}
+.stHelper {
+  width: 100%;
+  border-radius: 14px;
+  padding: 7px 11px;
+  background: #f7f2e9;
+  color: #483220;
+}
+.stHelper summary {
+  padding: 6px 0;
+  cursor: pointer;
+  color: #783310;
+  font-weight: 680;
+}
+.stHelper small {
+  font-size: 13px;
+}
+.stKeys {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  margin: 5px 0 11px;
+}
+.stKeys button {
+  background: #fffefa;
+  font-size: 24px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0;
+  color: #35291f;
+  border: 1px solid #ddcfbb;
+  border-radius: 9px;
+  box-shadow: 0 2px 0 #dbd2c0;
+}
+.stKeys button:active {
+  background: #ffdea2;
+  transform: translateY(2px);
+}
+.stHelper .rGroup {
+  margin-bottom: 8px;
+}
+@media (max-width: 443px) {
+  .stKeys {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .stReply #stAnswer::placeholder {
+    font-size: 13px;
+  }
+  .stHelper .rGroup button.rBtn {
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 360px) {
+  .stRead {
+    gap: 3px;
+  }
+  .stRead span {
+    padding: 4px 3px;
+  }
+}
