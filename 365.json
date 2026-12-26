@@ -1,14 +1,35 @@
 {
-  "slug": "demo",
-  "name": { "zh-HK": "示範 App", "en": "Demo app" },
-  "tagline": { "zh-HK": "輸入一段文字，AI 逐字回應", "en": "Type something and the AI answers as it writes" },
-  "description": { "zh-HK": "365 App 範本的示範頁。", "en": "The demo page of the 365 app template." },
-  "audiences": ["teacher"],
-  "subjects": ["cross"],
-  "levels": ["primary", "secondary"],
-  "usesAi": true,
+  "slug": "stroke-studio",
+  "name": {
+    "zh-HK": "一筆造字",
+    "en": "One Stroke Studio"
+  },
+  "tagline": {
+    "zh-HK": "招牌只亮一秒，同學能認出你寫的店名嗎？",
+    "en": "Can your classmates read a shop sign that lights up for one second?"
+  },
+  "description": {
+    "zh-HK": "畫一個共用部件，在街景中比較字距、筆畫和對比。請同學閃看招牌，再根據辨認結果修改，匯出圖像或字型。",
+    "en": "Draw a reusable character component, adjust spacing and test a neon sign in a street scene. Revise it after a quick reading test, then export a picture or font."
+  },
+  "audiences": [
+    "teacher",
+    "student"
+  ],
+  "subjects": [
+    "chinese",
+    "cross"
+  ],
+  "levels": [
+    "primary",
+    "secondary"
+  ],
+  "usesAi": false,
   "licence": "MIT",
-  "repoUrl": "https://github.com/evoke-AI-lab/365-app-template",
-  "author": "StarlingMind",
-  "screenshots": []
+  "repoUrl": "https://github.com/evoke-AI-lab/365-app-009-stroke-studio",
+  "author": "DD365",
+  "screenshots": [
+    "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/preview.webp"
+  ],
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/icon.png"
 }
