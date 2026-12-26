@@ -4,7 +4,7 @@
       "key": "main",
       "className": "type",
       "markup": "<div id=\"app\"></div><div role=\"status\" id=\"notice\" aria-live=\"polite\"></div><div id=\"paper\"></div>",
-      "entry": "week-two/src/type.js",
+      "entry": "room/main-boot.mjs",
       "styles": [
         "week-two/src/base.css",
         "week-two/src/type.css",
@@ -15,7 +15,8 @@
         "week-two/src/labs/type.css",
         "isomers/src/blackboard.css",
         "week-two/src/labs/room.css",
-        "week-two/src/labs/type4.css"
+        "week-two/src/labs/type4.css",
+        "room/host.css"
       ],
       "constants": "main.json"
     }

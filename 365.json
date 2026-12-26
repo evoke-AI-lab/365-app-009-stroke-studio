@@ -28,5 +28,8 @@
   "licence": "MIT",
   "repoUrl": "https://github.com/evoke-AI-lab/365-app-009-stroke-studio",
   "author": "DD365",
-  "screenshots": []
+  "screenshots": [
+    "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/preview.webp"
+  ],
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/icon.png"
 }
