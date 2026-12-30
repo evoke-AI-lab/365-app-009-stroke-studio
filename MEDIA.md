@@ -1,10 +1,10 @@
 # 一鏡兩個結局 · 009
 
-本機試用版。配樂及場景沿用聲畫實驗室的內部素材，原有編號不在此版本使用。編輯器使用瀏覽器的 Web Audio、Canvas 和 MediaRecorder。
+《一鏡兩個結局》使用聲畫實驗室的示範配樂及場景插畫。編輯器使用瀏覽器的 Web Audio、Canvas 和 MediaRecorder。
 
 - 12 張唱片封面和 8 幅香港情境插畫用 OpenAI 圖像生成工具製作。插畫描繪的是想像情境，並非真實學校、人物或某次演奏的紀錄。插畫、標誌、示例媒體及錄音均不包括在程式的 MIT 授權內。
 - 12 組示範音樂由 Suno 生成。每組有兩段獨立錄音，均由 Suno Studio 以完整混音 WAV 匯出。課堂版以固定增益調整各段整體響度，再轉為雙聲道 MP3。A、B 只是本套內的辨識代號。同一張卡兩個版本的旋律、速度和音色可以不同。
-- Suno 的訂閱及使用條款、公開發行及再授權屬不同問題。可參閱 [Suno 對付費方案使用權的說明](https://help.suno.com/en/articles/9601665-what-rights-do-i-have-with-a-paid-subscription) 及 [服務條款](https://suno.com/terms)。公開發行、再分發或收費部署前，請由權利持有人核實所需權利。請勿把整個素材庫當作 MIT 音樂庫公開再發行。
+- 專案負責人已確認，製作這 24 段錄音時使用有效的 Suno 付費方案，錄音及上述 20 幅 OpenAI 圖像可隨 009《一鏡兩個結局》公開發行。此確認只涵蓋隨本作品發行的用途。如要另行發行素材或授予他人使用權，請先核實所需權利。參閱 [Suno 付費方案使用權](https://help.suno.com/en/articles/9601665-what-rights-do-i-have-with-a-paid-subscription)、[Suno 服務條款](https://suno.com/terms) 及 [OpenAI 使用條款](https://openai.com/policies/terms-of-use/)。
 
 ## 課堂使用
 
@@ -44,4 +44,4 @@ Next viewer opens a blank round. When the next viewer first adds a response, the
 
 Recording happens in real time. A busy device can skip frames or end a track early. Replay cut starts just before the selected shot. With shot one selected, it checks the final transition of the full-score film. Replay ending starts two seconds before the end of the edit. For supported fragmented MP4 files, the app estimates video and audio end times. Listen and watch even if they match. For other formats, review the full recording. Normal recording targets 30 fps. Record again after a warning targets 15 fps to reduce load. Motion may look less smooth. Import still samples 10 frames per second. A completed new take replaces the previous one. Keep any take you want with Download video. The editable project excludes the recorded movie.
 
-Recordings, illustrations and branding remain outside the MIT licence. This package is for local classroom review. Confirm rights before any redistribution.
+The project owner confirmed that a paid Suno subscription was active when all 24 recordings were generated. These recordings and the 20 images created with OpenAI (12 covers and 8 scene illustrations) are cleared for public release as part of DD365 009, *Two Cuts*. The MIT licence for the code excludes recordings, artwork, sample media and branding. Check the rights you need before distributing the assets separately or sublicensing them. See [Suno’s paid plan guidance](https://help.suno.com/en/articles/9601665-what-rights-do-i-have-with-a-paid-subscription), [Suno’s terms](https://suno.com/terms) and [OpenAI’s terms](https://openai.com/policies/terms-of-use/).
