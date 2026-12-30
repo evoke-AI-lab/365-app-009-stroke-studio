@@ -1,23 +1,22 @@
 {
   "slug": "stroke-studio",
   "name": {
-    "zh-HK": "一筆造字",
-    "en": "One Stroke Studio"
+    "zh-HK": "一鏡兩個結局",
+    "en": "Two Cuts"
   },
   "tagline": {
-    "zh-HK": "招牌只亮一秒，同學能認出你寫的店名嗎？",
-    "en": "Can your classmates read a shop sign that lights up for one second?"
+    "zh-HK": "畫面一格也沒有改，為甚麼結局像變了？",
+    "en": "Can the same shot have two endings?"
   },
   "description": {
-    "zh-HK": "畫一個共用部件，在街景中比較字距、筆畫和對比。請同學閃看招牌，再根據辨認結果修改，匯出圖像或字型。",
-    "en": "Draw a reusable character component, adjust spacing and test a neon sign in a street scene. Revise it after a quick reading test, then export a picture or font."
+    "zh-HK": "剪輯四個鏡頭，製作兩條聲軌，請同伴盲看，找出改變故事的聲音。",
+    "en": "Cut four shots, score two soundtracks and test how a listener hears the story."
   },
   "audiences": [
     "teacher",
     "student"
   ],
   "subjects": [
-    "chinese",
     "cross"
   ],
   "levels": [
@@ -30,6 +29,10 @@
   "author": "DD365",
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/preview.webp"
+  ],
+  "languages": [
+    "zh",
+    "en"
   ],
   "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/icon.png"
 }
