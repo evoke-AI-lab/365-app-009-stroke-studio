@@ -112,3 +112,9 @@ Check `pnpm test`, `pnpm build` and `PORTAL_URL=https://example.invalid pnpm bui
 入口沿用 `/stroke-studio`。作品檔及課堂回應沿用 `sound-cut` 識別碼，試玩版的作品可以繼續使用。
 
 The registered route stays at `/stroke-studio`. Projects and classroom responses keep the `sound-cut` identifier from the preview.
+
+## 保留作品 · Keep work
+
+在「檔案」可選擇保留作品，預設關閉。保留鏡頭次序、字幕和配樂。加入自己的相片或影片後，請另存作品檔。裝置副本只適用於同一瀏覽器。若管理員已為本程式開啟 365 帳戶儲存，使用者可另行確認保留帳戶副本，供同一帳戶跨裝置取回。請勿輸入私人資料。在共用電腦只用作品檔，並保留最新的下載檔案作備份。刪除副本後，已開啟的作品仍在本頁。
+
+In Files, keeping work is off by default. Keeps the cut, captions and soundtrack choices. Save a project file if you add your own images or clips. A device copy stays in this browser. Where a portal administrator has enabled storage for this app, the user can confirm an account copy for use on another device. Use project files on shared computers. Keep personal details out of the work and download a backup. Removing a copy leaves the current page open.
