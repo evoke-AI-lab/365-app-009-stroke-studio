@@ -34,5 +34,42 @@
     "zh",
     "en"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-009-stroke-studio/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "配樂",
+        "剪接",
+        "聲畫關係",
+        "電影",
+        "敘事",
+        "鏡頭",
+        "聆聽"
+      ],
+      "en": [
+        "film editing",
+        "soundtracks",
+        "listening",
+        "storytelling",
+        "shot sequence",
+        "mood"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "用四個鏡頭剪成一段短片。先靜音播放，請觀眾用一句話寫下結局。保持鏡頭順序、字幕及長度不變，只替換配樂。\n\n分組以相反次序聽兩個版本。請每人指出一個聲音進入或停止的時刻，說明那個聲音怎樣影響他對主角的理解。",
+      "en": "Edit four shots into one sequence. Play it silently and ask the audience to write a one-sentence ending. Keep the shot order, captions and timing fixed while changing the soundtrack.\n\nLet two groups hear the versions in opposite orders. Ask each listener to identify one sound entrance or pause and explain how it affected their reading of the character."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "怎樣知道觀眾的看法是受配樂影響？",
+          "en": "How can we test whether the soundtrack affected the audience?"
+        },
+        "answer": {
+          "zh-HK": "先讓觀眾獨立記錄兩次的理解，然後才透露修改了甚麼。把他們提到的時間點與聲軌對照，也記錄兩次看法相同的回應。",
+          "en": "Collect independent responses before revealing the change. Compare the moments listeners cite with the soundtrack, and keep responses from those whose interpretation stayed the same."
+        }
+      }
+    ]
+  }
 }
